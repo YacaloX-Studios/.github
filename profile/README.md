@@ -13,6 +13,26 @@ The goal is simple:
 - 🌱 Learn by creating
 - 🔓 Open source what makes sense
 
+---
+
+## 📦 Projects
+
+### 🖥️ PC Parts Tracker
+
+A tool for tracking PC component prices and managing hardware builds.
+
+Features:
+
+- 💰 Monitor component prices
+- 📊 Analyze PC builds
+- 🧩 Manage hardware lists
+- 📦 Support for MercadoLibre (And more!)
+
+Repository:
+➡️ [PC Parts Tracker](https://github.com/YacaloX-Studios/PC-Parts-Tracker)
+
+---
+
 ## 📦 Current Status
 
 🚧 Just getting started.
