@@ -17,6 +17,22 @@ The goal is simple:
 
 ## 📦 Projects
 
+### 🖥️ Crash Nitro Kart Decomp
+
+A decompilation of the game made by [Vicarious Visions](https://en.wikipedia.org/wiki/Blizzard_Albany) and [Universal Interactive](https://es.wikipedia.org/wiki/Universal_Interactive) on 2003.
+
+Features:
+
+- 🧩 Reverse-engineered game engine and data structures
+- 📦 Asset extraction tools for GOB/GFC archives
+- 🎨 IGB model and texture parser
+- 📝 Documentation of proprietary file formats
+- 🛠️ Utilities for modding and research
+- ⚙️ Reproducible build system (work in progress)
+
+Repository:
+➡️ [cnk-decomp](https://github.com/YacaloX-Studios/cnk-decomp)
+
 ### 🖥️ PC Parts Tracker
 
 A tool for tracking PC component prices and managing hardware builds.
