@@ -28,7 +28,6 @@ Features:
 - 🎨 IGB model and texture parser
 - 📝 Documentation of proprietary file formats
 - 🛠️ Utilities for modding and research
-- ⚙️ Reproducible build system (work in progress)
 
 Repository:
 ➡️ [cnk-decomp](https://github.com/YacaloX-Studios/cnk-decomp)
